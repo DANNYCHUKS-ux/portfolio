@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daniel Chimaobim — Developer Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Fira+Code:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="index.css">
+<script src="index.js" defer></script>
+<body>
+
+<!-- Custom Cursor -->
+<div class="cursor" id="cursorDot"><div class="cursor-dot"></div></div>
+<div class="cursor" id="cursorRing"><div class="cursor-ring"></div></div>
+
+<!-- Particle Canvas -->
+<canvas id="particles"></canvas>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-logo">// daniel.dev</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-inner">
+    <div class="hero-tag"><span>// </span>hello, world — i am</div>
+    <h1 class="hero-name">
+      <span class="glitch" data-text="DANIEL">DANIEL</span><br>
+      <span class="line2">CHIMAOBIM</span>
+    </h1>
+    <p class="hero-role">
+      <span>Frontend Developer</span> &nbsp;·&nbsp; Web Designer &nbsp;·&nbsp; CS Student at Babcock University
+    </p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn-primary">View My Work</a>
+      <a href="#contact" class="btn-outline">Get In Touch</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    scroll to explore
+  </div>
+  <div class="float-badge">Available for opportunities ↓</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div style="max-width:1100px;margin:0 auto;">
+    <div class="section-tag reveal">// 01. about me</div>
+    <h2 class="section-title reveal">Who I <span class="accent">Am.</span></h2>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>I'm <strong>Ohaezu Daniel Chimaobim</strong>, a passionate frontend developer based in Lagos, Nigeria. I completed hands-on computer training where I built real websites from scratch — not just copied tutorials.</p>
+        <p>Currently studying at <strong>Babcock University</strong>, expanding my knowledge of computer science and programming. I believe in learning by building — every project is a chance to grow.</p>
+        <p>My journey started with HTML & CSS, and now I'm exploring <strong>JavaScript, C, C++, and Java</strong>. I'm hungry to become a full-stack developer and build things that matter.</p>
+      </div>
+      <div class="about-stats reveal">
+        <div class="stat-card">
+          <div class="stat-num" data-target="4">0</div>
+          <div class="stat-label">Years at Babcock<br>(2024–2028)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" data-target="5">0</div>
+          <div class="stat-label">Languages<br>Learning</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" data-target="1">0</div>
+          <div class="stat-label">Website Built<br>From Scratch</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" data-target="100">0</div>
+          <div class="stat-label">% Committed<br>to Growth</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" style="max-width:1200px;margin:0 auto;">
+  <div style="padding: 0;">
+    <div class="section-tag reveal">// 02. technical skills</div>
+    <h2 class="section-title reveal">What I <span class="accent">Build With.</span></h2>
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <div class="skill-icon">🌐</div>
+        <div class="skill-name">HTML5</div>
+        <div class="skill-desc">Semantic markup, accessibility best practices, and structured web content that search engines love.</div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Proficiency</span><span>75%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-width="75"></div></div>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon">🎨</div>
+        <div class="skill-name">CSS3</div>
+        <div class="skill-desc">Responsive layouts with Flexbox, animations, custom properties, and pixel-perfect designs.</div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Proficiency</span><span>70%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-width="70"></div></div>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon">⚙️</div>
+        <div class="skill-name">C Programming</div>
+        <div class="skill-desc">Variables, data types, loops, conditionals, and problem-solving with low-level thinking.</div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Proficiency</span><span>35%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-width="35"></div></div>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon">🔷</div>
+        <div class="skill-name">C++</div>
+        <div class="skill-desc">Basic syntax, I/O, and introductory object-oriented programming concepts.</div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Proficiency</span><span>30%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-width="30"></div></div>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon">☕</div>
+        <div class="skill-name">Java</div>
+        <div class="skill-desc">Basic programming concepts, simple application development, and object-oriented fundamentals.</div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Proficiency</span><span>25%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-width="25"></div></div>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon">🧠</div>
+        <div class="skill-name">Soft Skills</div>
+        <div class="skill-desc">Problem solving, attention to detail, team collaboration, and time management under pressure.</div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Proficiency</span><span>90%</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" data-width="90"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div style="max-width:1100px;margin:0 auto;">
+    <div class="section-tag reveal">// 03. education</div>
+    <h2 class="section-title reveal">Where I <span class="accent">Learn.</span></h2>
+    <div class="edu-card reveal">
+      <div class="edu-institution">Babcock University</div>
+      <div class="edu-degree">BSC. Computer Science — Ogun State, Nigeria</div>
+      <div class="edu-period">📅 October 2024 – July 2028 · Currently Enrolled</div>
+      <div class="edu-desc">Gaining comprehensive knowledge in computer science fundamentals, algorithms, data structures, and applied programming. Building strong theoretical foundations to complement hands-on development experience.</div>
+    </div>
+    <div style="height:32px"></div>
+    <div class="edu-card reveal" style="margin-top:0; border-color: var(--border);">
+      <div class="edu-institution">Computer Training School</div>
+      <div class="edu-degree">Practical Web Development — Lagos State, Nigeria</div>
+      <div class="edu-period">📅 Completed</div>
+      <div class="edu-desc">Completed intensive, hands-on training in web development. Built a complete functional website from scratch using HTML5 and CSS3. Learned layout techniques including Flexbox, styling, animations, and debugging processes.</div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div style="max-width:1200px;margin:0 auto;">
+    <div class="section-tag reveal">// 04. projects</div>
+    <h2 class="section-title reveal">What I've <span class="accent">Built.</span></h2>
+    <div class="projects-grid">
+      <a href="https://dannybo-i124.github.io/website-demo/" target="_blank" style="text-decoration: none;"><div class="project-card reveal">
+        <div class="project-num">01</div>
+        <div class="project-tag">// featured project</div>
+        <div class="project-name">Responsive Website</div>
+        <div class="project-desc">Designed and developed a fully functional website from scratch during training. Implemented semantic HTML structure, responsive CSS layouts, and smooth visual animations without any frameworks.</div>
+        <div class="project-stack">
+          <span class="stack-tag">HTML</span>
+          <span class="stack-tag">CSS</span>
+          <span class="stack-tag">Flexbox</span>
+          <span class="stack-tag">Animations</span>
+        </div>
+      </div></a>
+      <div class="project-card reveal">
+        <div class="project-num">02</div>
+        <div class="project-tag">// in progress</div>
+        <div class="project-name">University Projects</div>
+        <div class="project-desc">Ongoing coursework and programming projects at Babcock University. Building progressively complex systems as skills in Java, C, and C++ develop throughout the degree.</div>
+        <div class="project-stack">
+          <span class="stack-tag">Java</span>
+          <span class="stack-tag">C</span>
+          <span class="stack-tag">C++</span>
+          <span class="stack-tag">Algorithms</span>
+        </div>
+      </div>
+      <div class="project-card reveal">
+        <div class="project-num">03</div>
+        <div class="project-tag">// upcoming</div>
+        <div class="project-name">Next Project</div>
+        <div class="project-desc">Currently learning JavaScript to add interactivity to web projects. The next build will incorporate dynamic functionality, DOM manipulation, and API integration. Watch this space.</div>
+        <div class="project-stack">
+          <span class="stack-tag">JavaScript</span>
+          <span class="stack-tag">DOM API</span>
+          <span class="stack-tag">Coming Soon</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-inner reveal">
+    <div class="section-tag">// 05. contact</div>
+    <div class="contact-big">Let's<br><span class="accent">Talk.</span></div>
+    <p class="contact-sub">I'm open to internships, collaborations, and new opportunities. Whether you want to build something together or just say hi — my inbox is always open.</p>
+    <div class="contact-links">
+      <a href="mailto:danielchimaobim79@gmail.com" class="contact-link">
+        <span>✉</span> danielchimaobim79@gmail.com
+      </a>
+      <a href="tel:09123201061" class="contact-link">
+        <span>📱</span> 09123201061
+      </a>
+      <a href="#" class="contact-link">
+        <span>📍</span> Daily Times Estate, Lagos
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span>© 2024 Ohaezu Daniel Chimaobim</span>
+  <span>Built with HTML · CSS · JavaScript</span>
+  <span>Lagos, Nigeria 🇳🇬</span>
+</footer>
+</body>
+</html>
